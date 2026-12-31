@@ -49,16 +49,10 @@
 
 <div align="center">
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=guifre88&show_icons=true&hide=stars,issues&include_all_commits=true&rank_icon=github&bg_color=1c2029&title_color=f26420&icon_color=f26420&text_color=ffffff&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guifre88&layout=compact&langs_count=8&bg_color=1c2029&title_color=f26420&text_color=ffffff&hide_border=true" alt="Top Languages" />
 
-  <br/>
 
   <img src="https://streak-stats.demolab.com?user=guifre88&locale=pt_BR&background=1c2029&ring=f26420&fire=f26420&currStreakLabel=f26420&sideLabels=ffffff&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&hide_border=true" alt="GitHub Streak" />
 
-  <br/>
-
-  <img src="https://github-profile-trophy.vercel.app/?username=guifre88&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=7" alt="Trophies" />
 
 </div>
 
